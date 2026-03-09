@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders | MicroShop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/page.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+
+    <main class="container">
+      <header class="topbar">
+        <div class="brand">MicroShop</div>
+        <nav class="nav">
+          <a href="/index.html">Home</a>
+          <a href="/users.html">Users</a>
+          <a href="/products.html">Products</a>
+          <a class="active" href="/orders.html">Orders</a>
+        </nav>
+      </header>
+
+      <section class="panel page-header reveal">
+        <p class="eyebrow">Order Service</p>
+        <h1 class="title">Manage Orders</h1>
+        <p class="subtitle">Dedicated order page with separate JS module and revenue tracking.</p>
+      </section>
+
+      <section class="layout">
+        <article class="card reveal">
+          <h2>Place Order</h2>
+          <form id="orderForm">
+            <input name="user_id" placeholder="User ID" type="number" min="1" required />
+            <input name="product_id" placeholder="Product ID" required />
+            <input name="quantity" placeholder="Quantity" type="number" min="1" value="1" required />
+            <button type="submit">Place Order</button>
+          </form>
+          <div class="kpis">
+            <div class="kpi"><p class="label">Total orders</p><p class="value" id="ordersCount">0</p></div>
+            <div class="kpi"><p class="label">Revenue</p><p class="value" id="ordersRevenue">$0.00</p></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <h2>Order List</h2>
+          <button class="secondary" id="loadOrders">Refresh Orders</button>
+          <ul class="list" id="ordersList"></ul>
+        </article>
+      </section>
+
+      <p id="toast" class="toast"></p>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/orders.js"></script>
+  </body>
+</html>

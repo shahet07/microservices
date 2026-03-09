@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MicroShop Command Deck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/home.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+
+    <main class="container">
+      <header class="topbar">
+        <div class="brand">MicroShop</div>
+        <nav class="nav">
+          <a class="active" href="/index.html">Home</a>
+          <a href="/users.html">Users</a>
+          <a href="/products.html">Products</a>
+          <a href="/orders.html">Orders</a>
+        </nav>
+      </header>
+
+      <section class="panel hero reveal">
+        <p class="eyebrow">Docker + Microservices + Polyglot Persistence</p>
+        <h1 class="title">Control every service from dedicated pages</h1>
+        <p class="subtitle">Now split into separate experiences for User, Product, and Order management, with richer animations and cleaner maintenance boundaries.</p>
+
+        <div class="kpis">
+          <div class="kpi"><p class="label">Users</p><p class="value" id="kpiUsers">0</p></div>
+          <div class="kpi"><p class="label">Products</p><p class="value" id="kpiProducts">0</p></div>
+          <div class="kpi"><p class="label">Orders</p><p class="value" id="kpiOrders">0</p></div>
+          <div class="kpi"><p class="label">Revenue</p><p class="value" id="kpiRevenue">$0.00</p></div>
+        </div>
+      </section>
+
+      <section class="page-cards">
+        <a class="page-link" href="/users.html">
+          <article class="card reveal">
+            <h3>User Service Page</h3>
+            <p>Create and list user accounts on a dedicated view backed by PostgreSQL.</p>
+            <span class="ribbon">users.html</span>
+          </article>
+        </a>
+
+        <a class="page-link" href="/products.html">
+          <article class="card reveal">
+            <h3>Product Service Page</h3>
+            <p>Manage inventory and product catalog records in MongoDB.</p>
+            <span class="ribbon">products.html</span>
+          </article>
+        </a>
+
+        <a class="page-link" href="/orders.html">
+          <article class="card reveal">
+            <h3>Order Service Page</h3>
+            <p>Place and review orders with service-to-service validation flow.</p>
+            <span class="ribbon">orders.html</span>
+          </article>
+        </a>
+      </section>
+
+      <p id="toast" class="toast"></p>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/home.js"></script>
+  </body>
+</html>

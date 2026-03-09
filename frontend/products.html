@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | MicroShop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/page.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+
+    <main class="container">
+      <header class="topbar">
+        <div class="brand">MicroShop</div>
+        <nav class="nav">
+          <a href="/index.html">Home</a>
+          <a href="/users.html">Users</a>
+          <a class="active" href="/products.html">Products</a>
+          <a href="/orders.html">Orders</a>
+        </nav>
+      </header>
+
+      <section class="panel page-header reveal">
+        <p class="eyebrow">Product Service</p>
+        <h1 class="title">Manage Products</h1>
+        <p class="subtitle">Dedicated product management page with isolated scripts and enhanced motion.</p>
+      </section>
+
+      <section class="layout">
+        <article class="card reveal">
+          <h2>Create Product</h2>
+          <form id="productForm">
+            <input name="name" placeholder="Product name" required />
+            <input name="description" placeholder="Description" />
+            <input name="category" placeholder="Category" />
+            <input name="price" placeholder="Price" type="number" step="0.01" min="0" required />
+            <input name="stock" placeholder="Stock" type="number" min="0" value="0" />
+            <button type="submit">Create Product</button>
+          </form>
+          <div class="kpi"><p class="label">Total products</p><p class="value" id="productsCount">0</p></div>
+        </article>
+
+        <article class="card reveal">
+          <h2>Product List</h2>
+          <button class="secondary" id="loadProducts">Refresh Products</button>
+          <ul class="list" id="productsList"></ul>
+        </article>
+      </section>
+
+      <p id="toast" class="toast"></p>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/products.js"></script>
+  </body>
+</html>
